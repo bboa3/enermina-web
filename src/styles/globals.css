@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    @apply h-full;
+    --background: #ffffff;
+    --foreground: #ffffff;
+  }
+}
+
+@theme inline {
+  --color-white: #ffffff;
+  --color-primary-50: #edf9ff;
+  --color-primary-100: #d7f1ff;
+  --color-primary-200: #b9e8ff;
+  --color-primary-300: #88dbff;
+  --color-primary-400: #50c5ff;
+  --color-primary-500: #28a7ff;
+  --color-primary-600: #1e90ff;
+  --color-primary-700: #0a71eb;
+  --color-primary-800: #0f5abe;
+  --color-primary-900: #134e95;
+  --color-primary-950: #11305a;
+
+  --color-black-50: #f9fafb;
+  --color-black-100: #f3f4f6;
+  --color-black-200: #e5e7eb;
+  --color-black-300: #d1d5db;
+  --color-black-400: #9ca3af;
+  --color-black-500: #6b7280;
+  --color-black-600: #4b5563;
+  --color-black-700: #374151;
+  --color-black-800: #1f2937;
+  --color-black-900: #111827;
+  --color-black-950: #030712;
+
+  --font-poppins: "Poppins", sans-serif;
+}
+
+html,
+body {
+  @apply h-full;
+  @apply select-none;
+  @apply text-base;
+  @apply overflow-auto;
+  background: var(--color-white);
+  color: var(--color-black-950);
+  font-family: var(--font-poppins);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
