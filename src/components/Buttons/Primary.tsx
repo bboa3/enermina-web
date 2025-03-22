@@ -7,41 +7,43 @@ interface ButtonProps {
   onClick?: () => void;
   asChild?: boolean;
   as?: ElementType;
+  disabled?: boolean;
+  className?: string;
 }
 
-const PrimaryButton = forwardRef<HTMLButtonElement, ButtonProps>(({ children, href, onClick, asChild, as: Tag = 'button', ...rest }, ref) => {
-  const commonClasses = "flex items-center justify-center py-2.5 px-4 bg-primary-500 text-white font-semibold rounded-xl shadow bg-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75"
+const baseClasses = "inline-flex min-w-[10rem] items-center justify-center rounded-lg font-semibold focus:outline-none transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed";
 
+const PrimaryButton = forwardRef<HTMLButtonElement, ButtonProps>(({ children, href, onClick, asChild, as: Tag = 'button', disabled, className = '', ...rest }, ref) => {
+  const buttonClasses =
+    `${baseClasses} px-6 py-3 text-white bg-primary-600 hover:bg-primary-700 active:bg-primary-700 ` +
+    `focus:ring-2 focus:ring-primary-400 focus:ring-offset-2 shadow-sm ${className}`;
 
-  if (asChild && href) {
+  if (disabled) {
     return (
-      <Link href={href} ref={ref as any} {...rest}>
-        {React.Children.only(children)}
-      </Link>
-    );
-  } else if (asChild) {
-    return (
-      <Tag onClick={onClick} ref={ref} className={commonClasses} {...rest}>
-        {children}
-      </Tag>
-    );
-  } else if (href) {
-    return (
-      <Link href={href} className={commonClasses} ref={ref as any} {...rest}>
-        {children}
-      </Link>
-    );
-  } else {
-    return (
-      <button onClick={onClick} className={commonClasses} ref={ref} {...rest}>
+      <button className={buttonClasses} disabled ref={ref} {...rest}>
         {children}
       </button>
     );
   }
+
+  const content = asChild ? React.Children.only(children) : children;
+  const Component = href ? Link : Tag;
+
+  return (
+    <Component
+      href={href as string}
+      onClick={onClick}
+      className={buttonClasses}
+      ref={ref as any}
+      {...rest}
+    >
+      {content}
+    </Component>
+  );
 }
 );
 
-PrimaryButton.displayName = 'PrimaryButton';
 
+PrimaryButton.displayName = 'PrimaryButton';
 
 export default PrimaryButton;

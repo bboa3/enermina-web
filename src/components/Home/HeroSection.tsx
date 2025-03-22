@@ -1,36 +1,52 @@
 'use client';
 import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
 import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
-import enerminaGif from '@/assets/video/enermina.gif';
+import enerminaGifDesktop from '@/assets/video/enermina-desktop.gif';
+import enerminaGifMobile from '@/assets/video/enermina-mobile.gif';
 import PrimaryButton from '@/components/Buttons/Primary';
 import SecondaryButton from '@/components/Buttons/Secondary';
 import Image from 'next/image';
 import Link from 'next/link';
+import { useMediaQuery } from 'react-responsive';
 
 const HeroSection = () => {
+  const isDesktopOrLaptop = useMediaQuery({ minWidth: 1024 });
+  const isTabletOrMobile = useMediaQuery({ maxWidth: 1023 });
+
   return (
     <section className="w-full min-h-screen relative bg-black overflow-hidden">
       <div className="absolute w-full h-full inset-0">
-        <Image
-          width={500}
-          height={500}
-          className="w-full h-full object-cover"
-          src={enerminaGif}
-          alt="Missão Enermina"
-        />
+        {isDesktopOrLaptop && (
+          <Image
+            width={500}
+            height={500}
+            className="w-full h-full object-cover"
+            src={enerminaGifDesktop}
+            alt="Missão Enermina"
+          />
+        )}
+        {isTabletOrMobile && (
+          <Image
+            width={500}
+            height={500}
+            className="w-full h-full object-cover"
+            src={enerminaGifMobile}
+            alt="Missão Enermina"
+          />
+        )}
         <div className="absolute w-full h-full inset-0 aspect-1097/845 bg-linear-to-tr from-black-950 to-primary-950 opacity-70"></div>
       </div>
 
-      <div className="w-full h-full relative py-24 sm:py-32 lg:py-40">
-        <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto w-full lg:mx-0">
+      <div className="w-full h-full relative pt-22 pb-4 md:pb-8 sm:pt-32 lg:pt-40">
+        <div className="mx-auto max-w-7xl px-4 lg:px-8">
+          <div className="mx-auto w-full lg:mx-0 flex flex-col items-center">
             <h1 className="text-4xl font-bold tracking-tight text-white md:text-5xl text-center">
-              Explore the Power of Enermina
+              Explore o Poder da Enermina
             </h1>
             <p className="mt-2 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-300 text-center">
-              Unlock a wealth of knowledge and opportunities in Mozambique's energy and extractive industries. Download the Enermina app today!
+              Desbloqueie uma vasta gama de conhecimento e oportunidades nas indústrias de energia e extractivas de Moçambique. Baixe o aplicativo Enermina hoje!
             </p>
-            <div className="mt-10 flex justify-center items-center gap-x-6">
+            <div className="mt-5 md:mt-10 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">
               <PrimaryButton asChild>
                 <Link href="https://play.google.com/" target="_blank" rel="noreferrer">
                   <div className="flex items-center">
@@ -49,26 +65,26 @@ const HeroSection = () => {
               </SecondaryButton>
             </div>
 
-            <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
-              <div className="bg-black-800 bg-opacity-50 rounded-lg p-4">
-                <h3 className="text-lg font-semibold text-white">Enermina Documents</h3>
-                <p className="text-sm text-black-400 mt-1">Access and manage key industry documents.</p>
+            <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
+              <div className="bg-black-900/50 rounded-lg p-4">
+                <h3 className="text-lg font-semibold text-white">Enermina Documentos</h3>
+                <p className="text-sm text-black-300 mt-1">Acesse e gerencie documentos chave da indústria.</p>
               </div>
-              <div className="bg-black-800 bg-opacity-50 rounded-lg p-4">
+              <div className="bg-black-900/50 rounded-lg p-4">
                 <h3 className="text-lg font-semibold text-white">Enermina Empresas</h3>
-                <p className="text-sm text-black-400 mt-1">Connect with businesses in the energy sector.</p>
+                <p className="text-sm text-black-300 mt-1">Conecte-se com empresas do sector energético.</p>
               </div>
-              <div className="bg-black-800 bg-opacity-50 rounded-lg p-4">
+              <div className="bg-black-900/50 rounded-lg p-4">
                 <h3 className="text-lg font-semibold text-white">Enermina Profissionais</h3>
-                <p className="text-sm text-black-400 mt-1">Find and connect with industry professionals.</p>
+                <p className="text-sm text-black-300 mt-1">Encontre e conecte-se com profissionais da indústria.</p>
               </div>
-              <div className="bg-black-800 bg-opacity-50 rounded-lg p-4">
+              <div className="bg-black-900/50 rounded-lg p-4">
                 <h3 className="text-lg font-semibold text-white">Enermina Eventos</h3>
-                <p className="text-sm text-black-400 mt-1">Stay updated on industry events and conferences.</p>
+                <p className="text-sm text-black-300 mt-1">Mantenha-se atualizado sobre eventos e conferências da indústria.</p>
               </div>
-              <div className="bg-black-800 bg-opacity-50 rounded-lg p-4 sm:col-span-2">
+              <div className="bg-black-900/50 rounded-lg p-4 sm:col-span-2">
                 <h3 className="text-lg font-semibold text-white">Enermina Chat</h3>
-                <p className="text-sm text-black-400 mt-1">Communicate and collaborate with other users.</p>
+                <p className="text-sm text-black-300 mt-1">Comunique-se e colabore com outros usuários.</p>
               </div>
             </div>
           </div>

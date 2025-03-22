@@ -26,7 +26,7 @@ const Footer = () => {
           {footerLinks.map(link => (
             <li key={link.href}>
               <Link
-                href={link.href}
+                href='#'
                 className="mr-4 hover:underline md:mr-6"
               >
                 {link.name}

@@ -7,37 +7,41 @@ interface ButtonProps {
   onClick?: () => void;
   asChild?: boolean;
   as?: ElementType;
+  disabled?: boolean;
+  className?: string;
 }
 
-const SecondaryButton = forwardRef<HTMLButtonElement, ButtonProps>(
-  ({ children, href, onClick, asChild, as: Tag = 'button', ...rest }, ref) => {
-    const commonClasses = "flex items-center justify-center py-[0.590rem] px-4 bg-black-100/0 border border-primary-500 text-primary-500 font-semibold rounded-xl shadow hover:from-primary-600 hover:to-indigo-600 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75";
 
-    if (asChild && href) {
+const baseClasses = "inline-flex min-w-[10rem] items-center justify-center rounded-lg font-semibold focus:outline-none transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed";
+
+const SecondaryButton = forwardRef<HTMLButtonElement, ButtonProps>(
+  ({ children, href, onClick, asChild, as: Tag = 'button', disabled, className = '', ...rest }, ref) => {
+    const buttonClasses =
+      `${baseClasses} px-6 py-2.5 text-primary-600 hover:text-white bg-white border-2 border-primary-600 hover:bg-primary-600 ` +
+      `active:bg-primary-100 focus:ring-2 focus:ring-primary-400 focus:ring-offset-2 shadow-sm ${className}`;
+
+    if (disabled) {
       return (
-        <Link href={href} ref={ref as any} {...rest}>
-          {React.Children.only(children)}
-        </Link>
-      );
-    } else if (asChild) {
-      return (
-        <Tag onClick={onClick} ref={ref} className={commonClasses} {...rest}>
-          {children}
-        </Tag>
-      );
-    } else if (href) {
-      return (
-        <Link href={href} className={commonClasses} ref={ref as any} {...rest}>
-          {children}
-        </Link>
-      );
-    } else {
-      return (
-        <button onClick={onClick} className={commonClasses} ref={ref} {...rest}>
+        <button className={buttonClasses} disabled ref={ref} {...rest}>
           {children}
         </button>
       );
     }
+
+    const content = asChild ? React.Children.only(children) : children;
+    const Component = href ? Link : Tag;
+
+    return (
+      <Component
+        href={href as string}
+        onClick={onClick}
+        className={buttonClasses}
+        ref={ref as any}
+        {...rest}
+      >
+        {content}
+      </Component>
+    );
   }
 );
 

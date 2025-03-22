@@ -24,32 +24,26 @@ interface CartItem {
 export const cartItems: CartItem[] = [
   {
     id: '1',
-    name: 'Apple iPhone 15',
+    name: 'Livro - Conteúdo Local',
     price: 499,
     quantity: 1
   },
   {
     id: '2',
-    name: 'Apple iPad Air',
+    name: 'Documento 3 em 1',
     price: 799,
     quantity: 1
   },
   {
     id: '3',
-    name: 'Apple Watch Series 8',
+    name: 'Ebook - Moçambique na mão',
     price: 399,
     quantity: 1
   },
   {
     id: '4',
-    name: 'Apple Watch Series 9',
+    name: 'Economia - Moçambique na mão',
     price: 599,
-    quantity: 1
-  },
-  {
-    id: '5',
-    name: 'Apple Macbook Air',
-    price: 799,
     quantity: 1
   }
 ]

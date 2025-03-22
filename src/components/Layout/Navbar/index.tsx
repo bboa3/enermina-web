@@ -30,7 +30,7 @@ const Navbar: React.FC<Props> = () => {
                 navigation.map((item) => (
                   <li key={item.href}>
                     <Link
-                      href={item.href}
+                      href='#'
                       className={`flex text-base font-normal ${pathname === item.href
                         ? 'text-black-50'
                         : 'text-black-100 hover:text-black-300'
@@ -74,7 +74,17 @@ const Navbar: React.FC<Props> = () => {
                   </div>
                 ))
               }
-              <Link href="#" title="" className="mb-2 me-2 inline-flex w-full items-center justify-center rounded-lg bg-primary-700 px-5 py-2.5 text-base font-normal text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300" role="button">Proceder ao checkout</Link>
+              {
+                cartItems.length > 0 && (
+                  <>
+                    <div className="flex items-center justify-between">
+                      <p className="text-sm font-semibold leading-none text-black-900">Total</p>
+                      <p className="text-sm font-semibold leading-none text-black-900">{formatToMZN(cartItems.reduce((total, item) => total + item.price * item.quantity, 0))}</p>
+                    </div>
+                    <Link href="#" title="" className="mb-2 me-2 inline-flex w-full items-center justify-center rounded-lg bg-primary-700 px-5 py-2.5 text-base font-normal text-white hover:bg-primary-800 focus:outline-none focus:ring-4 focus:ring-primary-300" role="button">Proceder ao checkout</Link>
+                  </>
+                )
+              }
             </div>
 
             <button id="userDropdownButton1" data-dropdown-toggle="userDropdown1" type="button" className="inline-flex items-center rounded-lg justify-center p-2 hover:bg-black-100/10 text-base font-normal leading-none text-black-50">
@@ -88,7 +98,7 @@ const Navbar: React.FC<Props> = () => {
                 {
                   accountNavigation.map(item => (
                     <li key={item.href}>
-                      <Link href={item.href} title="" className="inline-flex w-full items-center gap-2 rounded-md px-3 py-2 text-sm hover:bg-black-100">
+                      <Link href='#' title="" className="inline-flex w-full items-center gap-2 rounded-md px-3 py-2 text-sm hover:bg-black-100">
                         {item.name}
                       </Link>
                     </li>
@@ -115,7 +125,7 @@ const Navbar: React.FC<Props> = () => {
             {
               navigation.map(item => (
                 <li key={item.href}>
-                  <Link href={item.href} title="" className="hover:">
+                  <Link href='#' title="" className="hover:">
                     {item.name}
                   </Link>
                 </li>
