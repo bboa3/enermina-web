@@ -1,9 +1,12 @@
 version: 1
 backend:
   phases:
+    preBuild:
+      commands:
+        - nvm install 20.5.0
+        - nvm use 20.5.0
     build:
       commands:
-        - npm install -g yarn
         - yarn install --frozen-lockfile
         - npx ampx generate outputs --branch main --app-id d13yvequtlg7r8
 frontend:
