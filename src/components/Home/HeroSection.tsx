@@ -38,13 +38,13 @@ const HeroSection = () => {
         <div className="absolute w-full h-full inset-0 aspect-1097/845 bg-linear-to-tr from-black-950 to-primary-950 opacity-70"></div>
       </div>
 
-      <div className="w-full h-full relative pt-22 pb-4 md:pb-8 sm:pt-32 lg:pt-40">
-        <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <div className="mx-auto w-full lg:mx-0 flex flex-col items-center">
-            <h1 className="text-4xl font-bold tracking-tight text-white md:text-5xl text-center">
+      <div className="w-full h-full relative pt-24 pb-4 md:pb-8 sm:pt-32 lg:pt-40">
+        <div className="mx-auto max-w-7xl h-full justify-center items-center flex px-4 lg:px-8">
+          <div className="mx-auto my-auto w-full lg:mx-0 flex flex-col items-center">
+            <h1 className="text-5xl font-bold tracking-tight text-white md:text-6xl text-center">
               Explore o Poder da Enermina
             </h1>
-            <p className="mt-2 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-300 text-center">
+            <p className="mt-2 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-200 text-center">
               Desbloqueie uma vasta gama de conhecimento e oportunidades nas indústrias de energia e extractivas de Moçambique. Baixe o aplicativo Enermina hoje!
             </p>
             <div className="mt-5 md:mt-10 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">
@@ -66,28 +66,38 @@ const HeroSection = () => {
               </SecondaryButton>
             </div>
 
-            <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
-              <div className="bg-black-900/70 rounded-lg p-3">
-                <h3 className="text-lg font-semibold text-white">Enermina Documentos</h3>
-                <p className="text-sm text-black-300 mt-1">Acesse e gerencie documentos chave da indústria.</p>
-              </div>
-              <div className="bg-black-900/70 rounded-lg p-3">
-                <h3 className="text-lg font-semibold text-white">Enermina Empresas</h3>
-                <p className="text-sm text-black-300 mt-1">Conecte-se com empresas do sector energético.</p>
-              </div>
-              <div className="bg-black-900/70 rounded-lg p-3">
-                <h3 className="text-lg font-semibold text-white">Enermina Profissionais</h3>
-                <p className="text-sm text-black-300 mt-1">Encontre e conecte-se com profissionais da indústria.</p>
-              </div>
-              <div className="bg-black-900/70 rounded-lg p-2">
-                <h3 className="text-lg font-semibold text-white">Enermina Eventos</h3>
-                <p className="text-sm text-black-300 mt-1">Mantenha-se atualizado sobre eventos e conferências da indústria.</p>
-              </div>
-              <div className="bg-black-900/70 rounded-lg p-3 sm:col-span-2">
-                <h3 className="text-lg font-semibold text-white">Enermina Chat</h3>
-                <p className="text-sm text-black-300 mt-1">Comunique-se e colabore com outros usuários.</p>
-              </div>
-            </div>
+            {
+              isTabletOrMobile ? (
+                <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
+                  <div className="bg-black-900/0 rounded-lg p-3 sm:col-span-2">
+                    <p className="text-sm text-black-300 mt-1 italic">Conectando Moçambique</p>
+                  </div>
+                </div>
+              ) : (
+                <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
+                  <div className="bg-black-900/70 rounded-lg p-3">
+                    <h3 className="text-lg font-semibold text-white">Enermina Documentos</h3>
+                    <p className="text-sm text-black-300 mt-1">Acesse e gerencie documentos chave da indústria.</p>
+                  </div>
+                  <div className="bg-black-900/70 rounded-lg p-3">
+                    <h3 className="text-lg font-semibold text-white">Enermina Empresas</h3>
+                    <p className="text-sm text-black-300 mt-1">Conecte-se com empresas do sector energético.</p>
+                  </div>
+                  <div className="bg-black-900/70 rounded-lg p-3">
+                    <h3 className="text-lg font-semibold text-white">Enermina Profissionais</h3>
+                    <p className="text-sm text-black-300 mt-1">Encontre e conecte-se com profissionais da indústria.</p>
+                  </div>
+                  <div className="bg-black-900/70 rounded-lg p-2">
+                    <h3 className="text-lg font-semibold text-white">Enermina Eventos</h3>
+                    <p className="text-sm text-black-300 mt-1">Mantenha-se atualizado sobre eventos e conferências da indústria.</p>
+                  </div>
+                  <div className="bg-black-900/70 rounded-lg p-3 sm:col-span-2">
+                    <h3 className="text-lg font-semibold text-white">Enermina Chat</h3>
+                    <p className="text-sm text-black-300 mt-1">Comunique-se e colabore com outros usuários.</p>
+                  </div>
+                </div>
+              )
+            }
           </div>
         </div>
       </div>
