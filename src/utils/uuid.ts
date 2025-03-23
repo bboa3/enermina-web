@@ -1,5 +1,5 @@
-import { uuidv7 } from 'uuidv7';
+import { v4 as uuidv4 } from 'uuid';
 
 export const generateUUID = (): string => {
-  return uuidv7();
+  return uuidv4();
 };

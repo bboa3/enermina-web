@@ -1,4 +1,5 @@
-import { PrimaryButtonLink } from '@/components/Buttons/Primary';
+import PrimaryButton from '@/components/Buttons/Primary';
+import Link from 'next/link';
 import React from 'react';
 
 interface EmptyResultProps {
@@ -16,7 +17,7 @@ export const EmptySearchResult: React.FC<EmptySearchResult> = ({ title, message,
     <div className='w-full h-full flex flex-col justify-center items-center'>
       <EmptyResult title={title} message={message} />
       <div className='w-48'>
-        <PrimaryButtonLink href={href}>{callToAction}</PrimaryButtonLink>
+        <PrimaryButton as={Link} href={href}>{callToAction}</PrimaryButton>
       </div>
     </div>
   )

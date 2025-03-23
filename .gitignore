@@ -42,7 +42,7 @@ next-env.d.ts
 
 
 # amplify
-.amplify
+.amplify/artifacts
 amplify_outputs*
 amplifyconfiguration*
 
