@@ -1,4 +1,5 @@
 'use client';
+
 import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
 import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
 import enerminaGifDesktop from '@/assets/video/enermina-desktop.gif';
@@ -66,23 +67,23 @@ const HeroSection = () => {
             </div>
 
             <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
-              <div className="bg-black-900/50 rounded-lg p-4">
+              <div className="bg-black-900/70 rounded-lg p-3">
                 <h3 className="text-lg font-semibold text-white">Enermina Documentos</h3>
                 <p className="text-sm text-black-300 mt-1">Acesse e gerencie documentos chave da indústria.</p>
               </div>
-              <div className="bg-black-900/50 rounded-lg p-4">
+              <div className="bg-black-900/70 rounded-lg p-3">
                 <h3 className="text-lg font-semibold text-white">Enermina Empresas</h3>
                 <p className="text-sm text-black-300 mt-1">Conecte-se com empresas do sector energético.</p>
               </div>
-              <div className="bg-black-900/50 rounded-lg p-4">
+              <div className="bg-black-900/70 rounded-lg p-3">
                 <h3 className="text-lg font-semibold text-white">Enermina Profissionais</h3>
                 <p className="text-sm text-black-300 mt-1">Encontre e conecte-se com profissionais da indústria.</p>
               </div>
-              <div className="bg-black-900/50 rounded-lg p-4">
+              <div className="bg-black-900/70 rounded-lg p-2">
                 <h3 className="text-lg font-semibold text-white">Enermina Eventos</h3>
                 <p className="text-sm text-black-300 mt-1">Mantenha-se atualizado sobre eventos e conferências da indústria.</p>
               </div>
-              <div className="bg-black-900/50 rounded-lg p-4 sm:col-span-2">
+              <div className="bg-black-900/70 rounded-lg p-3 sm:col-span-2">
                 <h3 className="text-lg font-semibold text-white">Enermina Chat</h3>
                 <p className="text-sm text-black-300 mt-1">Comunique-se e colabore com outros usuários.</p>
               </div>

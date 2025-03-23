@@ -1,7 +1,6 @@
 import "@/styles/globals.css";
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
-import Script from "next/script";
 
 const poppinsSans = Poppins({
   subsets: ['latin'],
@@ -26,7 +25,6 @@ export default function RootLayout({
         className={`${poppinsSans.variable} antialiased`}
       >
         {children}
-        <Script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js" strategy="beforeInteractive" />
       </body>
     </html>
   );

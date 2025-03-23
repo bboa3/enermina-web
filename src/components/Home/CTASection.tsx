@@ -12,7 +12,6 @@ const CTASection = () => {
     <section id="cta" className="bg-black-50 py-16">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
-          {/* Left Side: Text Content */}
           <div className="text-center md:text-left flex flex-col items-center">
             <h2 className="text-3xl font-bold tracking-tight text-black-900 sm:text-4xl">
               Pronto para desbloquear o poder da inteligência energética de Moçambique?
