@@ -23,7 +23,7 @@ const Navbar = () => {
       <div className="max-w-screen-2xl w-full flex items-center justify-between px-2 mx-auto">
         <FlowbiteNavbar.Brand as={Link} href="/">
           <LogoImg className="block w-auto h-6 md:h-8" />
-          <span className="self-center whitespace-nowrap text-xl font-semibold text-white ml-1">Enermina</span>
+          <span className="self-center whitespace-nowrap text-base font-medium leading-none text-white ml-1">Enermina</span>
         </FlowbiteNavbar.Brand>
 
         <ul className="hidden lg:flex items-center justify-center gap-6 md:gap-8">
@@ -116,7 +116,7 @@ const Navbar = () => {
             </div>
           </Dropdown>
 
-          <FlowbiteNavbar.Toggle barIcon={MenuIcon} className="inline-flex lg:hidden items-center justify-center hover:bg-black-100/20 rounded-md p-0 ml-2 text-white" />
+          <FlowbiteNavbar.Toggle barIcon={MenuIcon} className="inline-flex lg:hidden items-center justify-center hover:bg-black-100/20 rounded-md p-0 text-white" />
         </div>
       </div>
 
