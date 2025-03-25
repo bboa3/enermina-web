@@ -39,13 +39,11 @@ const CTASection = () => {
             </div>
           </div>
 
-          <div className="relative">
+          <div className="relative py-10 md:py-32">
             <Image
               src={enerminaAppImg}
               alt="Aplicação Enermina num telemóvel"
-              width={500}
-              height={600}
-              className="rounded-lg"
+              className="rounded-lg w-full h-full object-cover"
               style={{ objectFit: 'contain' }}
             />
           </div>

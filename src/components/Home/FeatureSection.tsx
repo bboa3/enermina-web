@@ -14,8 +14,6 @@ const FeatureSection = () => {
             <Image
               src={teamWorkingImg}
               alt="Equipa Enermina"
-              width={600}
-              height={400}
               className="w-full h-full object-cover"
             />
           </div>
@@ -25,68 +23,68 @@ const FeatureSection = () => {
               Concebido para Colaboração e Insights Impactantes
             </h2>
             <p className="text-lg text-black-700 mb-8">
-              A Enermina foi criada para proporcionar ótimas experiências, conectando você com a informação e as pessoas certas nas indústrias de energia e extractivas de Moçambique. Acesse recursos chave, faça networking com profissionais e mantenha-se informado sem esforço.
+              Enermina é criada ser o ponto de convergência e base de dados única de documentos essenciais, empresas, profissionais, eventos e oportunidades locais em Moçambique.
             </p>
 
             <ul className="space-y-6">
               <li>
                 <Link href="#" className="flex items-center text-black-700 hover:text-black-900">
-                  <div className='h-8 w-8 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
+                  <div className='h-10 w-10 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
                     <DocumentIcon className="h-full w-full text-primary-600" />
                   </div>
                   <div className="flex-grow">
-                    <h3 className="text-lg font-semibold text-black-900">Enermina Documentos</h3>
-                    <p className="text-sm text-black-700">Acesse e gerencie uma vasta biblioteca de documentos relacionados à indústria.</p>
+                    <h3 className="text-lg font-semibold text-black-900">Documentos</h3>
+                    <p className="text-sm text-black-700">Vamos divulgar e rentabilizar suas ideias elevando a extensão científica, reporting compliance e acesso à informação essencial em Moçambique.</p>
                   </div>
-                  <ArrowRightIcon className="h-5 w-5 text-primary-600 ml-2" />
+                  <ArrowRightIcon className="h-6 w-6 text-primary-600 ml-2" />
                 </Link>
               </li>
               <li>
                 <Link href="#" className="flex items-center text-black-700 hover:text-black-900">
-                  <div className='h-8 w-8 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
+                  <div className='h-10 w-10 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
                     <BuildingOfficeIcon className="h-full w-full text-primary-600" />
                   </div>
                   <div className="flex-grow">
-                    <h3 className="text-lg font-semibold text-black-900">Enermina Empresas</h3>
-                    <p className="text-sm text-black-700">Conecte-se com empresas líderes nos sectores de energia e extractivos.</p>
+                    <h3 className="text-lg font-semibold text-black-900">Empresas</h3>
+                    <p className="text-sm text-black-700">Vamos posicionar sua marca no mercado para facilitar o procurement, due diligence, parcerias e ligações económicas em Moçambique.</p>
                   </div>
-                  <ArrowRightIcon className="h-5 w-5 text-primary-600 ml-2" />
+                  <ArrowRightIcon className="h-6 w-6 text-primary-600 ml-2" />
                 </Link>
               </li>
               <li>
                 <Link href="#" className="flex items-center text-black-700 hover:text-black-900">
-                  <div className='h-8 w-8 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
+                  <div className='h-10 w-10 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
                     <UserGroupIcon className="h-full w-full text-primary-600" />
                   </div>
                   <div className="flex-grow">
-                    <h3 className="text-lg font-semibold text-black-900">Enermina Profissionais</h3>
-                    <p className="text-sm text-black-700">Encontre e faça networking com profissionais da sua área.</p>
+                    <h3 className="text-lg font-semibold text-black-900">Profissionais</h3>
+                    <p className="text-sm text-black-700">Vamos projectar carreiras facilitando a ligações profissionais, due diligence (data verification) e recrutamento em Moçambique.</p>
                   </div>
-                  <ArrowRightIcon className="h-5 w-5 text-primary-600 ml-2" />
+                  <ArrowRightIcon className="h-6 w-6 text-primary-600 ml-2" />
                 </Link>
               </li>
               <li>
                 <Link href="#" className="flex items-center text-black-700 hover:text-black-900">
-                  <div className='h-8 w-8 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
+                  <div className='h-10 w-10 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
                     <CalendarDaysIcon className="h-full w-full text-primary-600" />
                   </div>
                   <div className="flex-grow">
-                    <h3 className="text-lg font-semibold text-black-900">Enermina Eventos</h3>
-                    <p className="text-sm text-black-700">Mantenha-se informado sobre os próximos eventos e conferências da indústria.</p>
+                    <h3 className="text-lg font-semibold text-black-900">Eventos</h3>
+                    <p className="text-sm text-black-700">Acesso ilimitado ao Networking, Parcerias, Negócios, Ligações Económicas, Profissionais e Científicas em Moçambique.</p>
                   </div>
-                  <ArrowRightIcon className="h-5 w-5 text-primary-600 ml-2" />
+                  <ArrowRightIcon className="h-6 w-6 text-primary-600 ml-2" />
                 </Link>
               </li>
               <li>
                 <Link href="#" className="flex items-center text-black-700 hover:text-black-900">
-                  <div className='h-8 w-8 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
+                  <div className='h-10 w-10 flex justify-center items-center p-1.5 bg-primary-100 rounded-full mr-4'>
                     <ChatBubbleLeftRightIcon className="h-full w-full text-primary-600" />
                   </div>
                   <div className="flex-grow">
-                    <h3 className="text-lg font-semibold text-black-900">Enermina Chat</h3>
-                    <p className="text-sm text-black-700">Colabore e comunique-se com outros usuários da Enermina.</p>
+                    <h3 className="text-lg font-semibold text-black-900">Enermina Messenger</h3>
+                    <p className="text-sm text-black-700">Seguros em Privado Vamos Conversar, Partilhar Momentos e Ideias a Trabalhar.</p>
                   </div>
-                  <ArrowRightIcon className="h-5 w-5 text-primary-600 ml-2" />
+                  <ArrowRightIcon className="h-6 w-6 text-primary-600 ml-2" />
                 </Link>
               </li>
             </ul>

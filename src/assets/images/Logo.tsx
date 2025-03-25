@@ -9,8 +9,6 @@ const LogoImg: React.FC<Props> = ({ ...i }) => {
   return (
     <div {...i}>
       <Image
-        width={500}
-        height={500}
         className="w-full h-full object-cover"
         src={logoWhiteImg} alt="Enermina"
       />

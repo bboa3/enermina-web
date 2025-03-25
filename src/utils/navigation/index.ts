@@ -1,10 +1,10 @@
 export const navigation = [
-  { name: 'Página Inicial', href: '/', current: true },
-  { name: 'Notícias', href: '/noticias', current: false },
-  { name: 'Podcasts', href: '/podcasts', current: false },
-  { name: 'Fotografias', href: '/fotografias', current: false },
-  { name: 'Projetos', href: '/projetos', current: false },
-  { name: "Academia", href: '/academia', current: false },
+  { name: 'Página Inicial', href: '/' },
+  { name: 'Notícias', href: '/noticias' },
+  { name: 'Podcasts', href: '/podcasts' },
+  { name: 'Fotografias', href: '/fotografias' },
+  { name: 'Projetos', href: '/projetos' },
+  { name: "Studios", href: '/studios' },
 ]
 
 export const accountNavigation = [
