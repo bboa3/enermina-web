@@ -39,7 +39,7 @@ const CTASection = () => {
             </div>
           </div>
 
-          <div className="relative py-10 md:py-32">
+          <div className="relative w-full h-full max-h-[40rem]">
             <Image
               src={enerminaAppImg}
               alt="Aplicação Enermina num telemóvel"

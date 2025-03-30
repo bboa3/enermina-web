@@ -1,5 +1,4 @@
 'use client';
-
 import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
 import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
 import enerminaGifDesktop from '@/assets/video/enermina-desktop.gif';
@@ -19,20 +18,18 @@ const HeroSection = () => {
       <div className="absolute w-full h-full inset-0">
         {isDesktopOrLaptop && (
           <Image
-            width={500}
-            height={500}
             className="w-full h-full object-cover"
             src={enerminaGifDesktop}
             alt="Missão Enermina"
+            priority={true}
           />
         )}
         {isTabletOrMobile && (
           <Image
-            width={500}
-            height={500}
             className="w-full h-full object-cover"
             src={enerminaGifMobile}
             alt="Missão Enermina"
+            priority={true}
           />
         )}
         <div className="absolute w-full h-full inset-0 aspect-1097/845 bg-linear-to-tr from-black-950 to-primary-950 opacity-70"></div>
@@ -44,7 +41,7 @@ const HeroSection = () => {
             <h1 className="text-5xl font-bold tracking-tight text-white md:text-6xl text-center">
               Vamos Conectar Energias?
             </h1>
-            <p className="mt-2 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-200 text-center">
+            <p className="mt-4 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-200 text-center">
               Encontre Todos Documentos, Profissionais, Empresas, Eventos e Oportunidades Locais em Moçambique na Enermina - Plataforma Única do Conteúdo Local. Baixe o aplicativo Enermina hoje!
             </p>
             <div className="mt-5 md:mt-10 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">

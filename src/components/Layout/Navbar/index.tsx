@@ -28,10 +28,10 @@ const Navbar = () => {
 
         <ul className="hidden lg:flex items-center justify-center gap-6 md:gap-8">
           {
-            navigation.map((item) => (
-              <li key={item.href}>
+            navigation.map((item, index) => (
+              <li key={`menu-${index}`}>
                 <Link
-                  href='#'
+                  href={item.href}
                   className={`inline-flex items-center rounded-lg justify-center p-1.5 text-base font-normal text-white ${pathname === item.href
                     ? 'bg-black-100/0 hover:bg-black-100/10'
                     : 'bg-black-100/0 hover:bg-black-100/10'
@@ -121,9 +121,9 @@ const Navbar = () => {
       </div>
 
       <FlowbiteNavbar.Collapse className="lg:hidden bg-white p-4 border-0 rounded-lg space-y-3">
-        {navigation.map((item) => (
+        {navigation.map((item, index) => (
           <FlowbiteNavbar.Link
-            key={item.href}
+            key={`mobile-menu-${index}`}
             as={Link}
             href="#"
             active={pathname === item.href}
