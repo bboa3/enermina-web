@@ -1,4 +1,6 @@
-import appUserImg from '@/assets/images/enermina-app.webp';
+import examImg from '@/assets/images/enermina-app.webp';
+import bookImg from '@/assets/images/logo.webp';
+import teamWorkingImg from '@/assets/images/team-working.webp';
 import HeroContainer from '@/components/Academy/HeroContainer';
 import CarouselSwiper from '@/components/Carousel';
 import Link from 'next/link';
@@ -7,17 +9,17 @@ import PrimaryButton from '../Buttons/Primary';
 const courses = [
   {
     id: 'course-1',
-    img: appUserImg,
+    img: bookImg,
     title: 'O Livro de Conteúdo Local',
   },
   {
     id: 'course-2',
-    img: appUserImg,
+    img: teamWorkingImg,
     title: 'Exame de Conteúdo Local',
   },
   {
     id: 'course-3',
-    img: appUserImg,
+    img: examImg,
     title: 'Índice Social de Responsabilidade Social',
   }
 ]
