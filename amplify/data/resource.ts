@@ -35,9 +35,11 @@ const conversationParticipantRole = ['ADMIN', 'MODERATOR', 'MEMBER'];
 const userRoles = ['ADMIN', 'PROFESSIONAL', 'SUBSCRIBER'] as const;
 const articleStatuses = ['DRAFT', 'PUBLISHED', 'ARCHIVED'] as const;
 const mediaTypes = ['IMAGE', 'VIDEO'] as const;
-const categoryTypes = ['ARTICLE', 'BUSINESS', 'EVENT', 'RESOURCE'] as const;
+const categoryTypes = ['ARTICLE', 'BUSINESS', 'EVENT', 'RESOURCE', 'OPPORTUNITY'] as const;
 const paymentTransactionStatus = ['SUCCESS', 'FAILED', 'PENDING', 'REFUNDED'];
 const invoiceSourceType = ['RESOURCE_ORDER', 'EVENT_ORDER'] as const;
+const opportunityTypes = ['COMPETITION', 'VACANCY', 'SCHOLARSHIP', 'FUND'] as const;
+const opportunityStatus = ['DRAFT', 'OPEN', 'CLOSED', 'ARCHIVED'] as const;
 
 const schema = a.schema({
   addUserToGroup: a
@@ -287,6 +289,7 @@ const schema = a.schema({
     ratings: a.hasMany('rating', 'ratedItemId'),
     uploadedResources: a.hasMany('resource', 'professionalId'),
     user: a.belongsTo('user', 'ownerId'),
+    opportunities: a.hasMany('opportunity', 'createdById'),
   }).identifier(['ownerId'])
     .authorization(allow => [
       allow.authenticated().to(['read']),
@@ -543,6 +546,31 @@ const schema = a.schema({
       allow.owner().to(['create', 'read', 'update']),
       allow.groups(['ADMIN', 'PROFESSIONAL']).to(['read', 'create', 'update']),
     ]),
+
+  opportunity: a.model({
+    id: a.id().required(),
+    title: a.string().required(),
+    description: a.string().required(),
+    type: a.enum(opportunityTypes),
+    status: a.enum(opportunityStatus),
+    applicationDeadline: a.datetime().required(),
+    postedDate: a.datetime().required(),
+    eligibilityCriteria: a.string(),
+    benefits: a.string(),
+    applicationLink: a.string().required(),
+    contactEmail: a.string().required(),
+    contactPhone: a.string().required(),
+    organization: a.string(),
+    createdById: a.id().required(),
+    tags: a.string().array(),
+    professional: a.belongsTo('professional', 'createdById'),
+  })
+    .authorization(allow => [
+      allow.guest().to(['read']),
+      allow.authenticated().to(['read']),
+      allow.ownerDefinedIn('createdById').to(['create', 'read', 'update', 'delete']),
+      allow.groups(['ADMIN']).to(['create', 'read', 'update', 'delete']),
+    ]).disableOperations(['subscriptions']),
 
   notification: a.model({
     id: a.id().required(),

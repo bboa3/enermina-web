@@ -1,6 +1,7 @@
-import examImg from '@/assets/images/enermina-app.webp';
-import bookImg from '@/assets/images/logo.webp';
-import teamWorkingImg from '@/assets/images/team-working.webp';
+import academyCarousel1Img from '@/assets/images/academy-carousel-1.webp';
+import academyCarousel2Img from '@/assets/images/academy-carousel-2.webp';
+import academyCarousel3Img from '@/assets/images/academy-carousel-3.webp';
+import academyCarousel4Img from '@/assets/images/academy-carousel-4.webp';
 import HeroContainer from '@/components/Academy/HeroContainer';
 import CarouselSwiper from '@/components/Carousel';
 import Link from 'next/link';
@@ -8,19 +9,24 @@ import PrimaryButton from '../Buttons/Primary';
 
 const courses = [
   {
-    id: 'course-1',
-    img: bookImg,
+    id: 'academy-carousel-1',
+    img: academyCarousel1Img,
     title: 'O Livro de Conteúdo Local',
   },
   {
-    id: 'course-2',
-    img: teamWorkingImg,
+    id: 'academy-carousel-2',
+    img: academyCarousel2Img,
     title: 'Exame de Conteúdo Local',
   },
   {
-    id: 'course-3',
-    img: examImg,
+    id: 'academy-carousel-3',
+    img: academyCarousel3Img,
     title: 'Índice Social de Responsabilidade Social',
+  },
+  {
+    id: 'academy-carousel-4',
+    img: academyCarousel4Img,
+    title: 'O Livro de Conteúdo Local',
   }
 ]
 
