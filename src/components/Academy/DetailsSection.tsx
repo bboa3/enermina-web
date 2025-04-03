@@ -1,4 +1,4 @@
-import { BuildingOfficeIcon, CalendarDaysIcon, ChatBubbleLeftRightIcon, DocumentIcon, UserGroupIcon } from "@heroicons/react/24/outline";
+import { BuildingOfficeIcon, BuildingStorefrontIcon, CalendarDaysIcon, ChatBubbleLeftRightIcon, DocumentIcon, UserGroupIcon } from "@heroicons/react/24/outline";
 
 
 const DetailsSection = () => {
@@ -19,7 +19,7 @@ const DetailsSection = () => {
       description: "Academias, PMEs, Conteúdo Local, Instituições Públicas, Multinacionais, Organizações da Sociedade Civil."
     },
     {
-      Icon: CalendarDaysIcon,
+      Icon: BuildingStorefrontIcon,
       title: "Oportunidades",
       description: "Concursos, Emprego, Bolsas de Estudo, Fundos, Projectos e Commodities."
     },
@@ -54,7 +54,7 @@ const DetailsSection = () => {
 
       <section className="mb-16 bg-gradient-to-r from-blue-600 to-indigo-700 text-white p-8 md:p-12 rounded-lg shadow-xl">
         <h2 className="text-3xl font-bold text-center mb-3">Academia</h2>
-        <h3 className="text-xl font-semibold text-center text-blue-200 mb-8">Estratégica do Conteúdo Local</h3>
+        <h3 className="text-xl font-semibold text-center text-blue-200 mb-8">Estratégia do Conteúdo Local</h3>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10 text-center">
           <div>
