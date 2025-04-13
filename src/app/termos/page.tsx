@@ -1,6 +1,6 @@
 import Layout from "@/components/Layout";
 
-export default function Terms() {
+export default function TermsAndConditions() {
   return (
     <Layout>
       <div className="w-full h-full flex-col items-center justify-center">

@@ -9,6 +9,7 @@ const footerLinks = [
   { name: 'Projetos', href: '/projetos' },
   { name: 'Contactos', href: '/contactos' },
   { name: 'Termos e Condições', href: '/termos' },
+  { name: 'Política de Privacidade', href: '/politicas' },
 ]
 
 const Footer = () => {
