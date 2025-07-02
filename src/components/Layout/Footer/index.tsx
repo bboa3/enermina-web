@@ -7,7 +7,7 @@ const footerLinks = [
   { name: 'Podcasts', href: '/podcasts' },
   { name: 'Fotografias', href: '/fotografias' },
   { name: 'Projetos', href: '/projetos' },
-  { name: 'Contactos', href: '/contactos' },
+  { name: 'Contactos', href: '/fale-connosco' },
   { name: 'Termos e Condições', href: '/termos' },
   { name: 'Política de Privacidade', href: '/politicas' },
 ]
@@ -36,10 +36,7 @@ const Footer = () => {
           ))}
         </ul>
         <span className="text-sm text-black-500 sm:text-center">
-          &copy; 2017-2025{' '}
-          <Link href="/" className="hover:underline">
-            Mozambique Energy Intelligence, LDA
-          </Link>. Todos direitos reservados.
+
         </span>
       </div>
     </footer>

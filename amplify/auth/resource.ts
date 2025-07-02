@@ -9,6 +9,12 @@ export const auth = defineAuth({
   loginWith: {
     email: true,
   },
+  senders: {
+    email: {
+      fromEmail: "svp@enermina.org",
+      fromName: "Enermina Support"
+    },
+  },
   groups: GROUP,
   triggers: {
     postConfirmation

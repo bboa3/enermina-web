@@ -5,6 +5,7 @@ import { addUserToGroup } from '../functions/add-user-to-group/resource';
 import { adminCreateUser } from '../functions/admin-create-user/resource';
 import { createStreamToken } from '../functions/create-stream-token/resource';
 import { deleteSearchableRecord } from '../functions/delete-searchable-record/resource';
+import { supportContactEmail } from '../functions/support-contact-email/resource';
 
 const addressOwnerType = ['BUSINESS', 'EVENT', 'USER'] as const;
 const eventStatus = ['DRAFT', 'UPCOMING', 'ONGOING', 'COMPLETED'];
@@ -97,6 +98,22 @@ const schema = a.schema({
     })
     .authorization((allow) => [allow.authenticated()])
     .handler(a.handler.function(createStreamToken))
+    .returns(a.customType({
+      content: a.string()
+    })),
+
+  supportContactEmail: a
+    .mutation()
+    .arguments({
+      name: a.string().required(),
+      email: a.string().required(),
+      phone: a.string(),
+      reason: a.string().required(),
+      subject: a.string(),
+      message: a.string().required(),
+    })
+    .authorization((allow) => [allow.guest()])
+    .handler(a.handler.function(supportContactEmail))
     .returns(a.customType({
       content: a.string()
     })),
@@ -549,6 +566,7 @@ const schema = a.schema({
 
   opportunity: a.model({
     id: a.id().required(),
+    image: a.string(),
     title: a.string().required(),
     description: a.string().required(),
     type: a.enum(opportunityTypes),
