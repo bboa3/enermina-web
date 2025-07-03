@@ -3,10 +3,9 @@ import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
 import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
 import enerminaGifDesktop from '@/assets/video/enermina-desktop.gif';
 import enerminaGifMobile from '@/assets/video/enermina-mobile.gif';
-import PrimaryButton from '@/components/Buttons/Primary';
-import SecondaryButton from '@/components/Buttons/Secondary';
+import { PrimaryButtonLink } from '@/components/Buttons/Primary';
+import { SecondaryButtonLink } from '@/components/Buttons/Secondary';
 import Image from 'next/image';
-import Link from 'next/link';
 import { useMediaQuery } from 'react-responsive';
 
 const HeroSection = () => {
@@ -44,23 +43,19 @@ const HeroSection = () => {
             <p className="mt-4 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-200 text-center">
               Encontre Todos Documentos, Profissionais, Empresas, Eventos e Oportunidades Locais em Moçambique na Enermina - Plataforma Única do Conteúdo Local. Baixe o aplicativo Enermina hoje!
             </p>
-            <div className="mt-5 md:mt-10 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">
-              <PrimaryButton asChild>
-                <Link href="https://play.google.com/" target="_blank" rel="noreferrer">
-                  <div className="flex items-center">
-                    <PlayStoreIcon className="w-5 h-5 mr-2" />
-                    Baixar para Android
-                  </div>
-                </Link>
-              </PrimaryButton>
-              <SecondaryButton asChild>
-                <Link href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer">
-                  <div className="flex items-center bg-transparent">
-                    <AppleBrandIcon className="w-5 h-5 mr-2" />
-                    Baixar para iOS
-                  </div>
-                </Link>
-              </SecondaryButton>
+            <div className="w-full max-w-[32rem] flex flex-col sm:flex-row gap-3">
+              <PrimaryButtonLink href="https://play.google.com/" target="_blank" rel="noreferrer">
+                <div className="flex items-center">
+                  <PlayStoreIcon className="w-5 h-5 mr-2" />
+                  Baixar para Android
+                </div>
+              </PrimaryButtonLink>
+              <SecondaryButtonLink href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer">
+                <div className="flex items-center bg-transparent">
+                  <AppleBrandIcon className="w-5 h-5 mr-2" />
+                  Baixar para iOS
+                </div>
+              </SecondaryButtonLink>
             </div>
 
             {

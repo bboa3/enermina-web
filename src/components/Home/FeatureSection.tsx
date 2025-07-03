@@ -1,6 +1,6 @@
 'use client';
 import teamWorkingImg from '@/assets/images/team-working.webp';
-import PrimaryButton from '@/components/Buttons/Primary';
+import { PrimaryButton } from '@/components/Buttons/Primary';
 import { ArrowDownOnSquareIcon, ArrowRightIcon, BuildingOfficeIcon, CalendarDaysIcon, ChatBubbleLeftRightIcon, DocumentIcon, UserGroupIcon } from '@heroicons/react/24/outline'; // Example icons
 import Image from 'next/image';
 import Link from 'next/link';
@@ -98,8 +98,8 @@ const FeatureSection = () => {
           <p className="mt-2 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-700 text-center">
             Desbloqueie uma vasta gama de conhecimento e oportunidades nas indústrias de energia e extractivas de Moçambique. Baixe o aplicativo Enermina hoje!
           </p>
-          <div className="mt-5 md:mt-10 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-center gap-4">
-            <PrimaryButton asChild>
+          <div className="w-full max-w-[20rem] flex flex-col sm:flex-row gap-3">
+            <PrimaryButton>
               <div className='flex items-center'>
                 <ArrowDownOnSquareIcon className="w-6 h-6 mr-2" />
                 <Link href="#cta">

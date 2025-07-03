@@ -3,9 +3,8 @@ import academyCarousel2Img from '@/assets/images/academy-carousel-2.webp';
 import academyCarousel3Img from '@/assets/images/academy-carousel-3.webp';
 import academyCarousel4Img from '@/assets/images/academy-carousel-4.webp';
 import HeroContainer from '@/components/Academy/HeroContainer';
+import { PrimaryButtonLink } from '@/components/Buttons/Primary';
 import CarouselSwiper from '@/components/Carousel';
-import Link from 'next/link';
-import PrimaryButton from '../Buttons/Primary';
 
 const courses = [
   {
@@ -39,11 +38,9 @@ const HeroSectionSwiper = () => {
             <HeroContainer key={course.id} bgImage={course.img}>
               <div className="text-center">
                 <h2 className="text-4xl md:text-6xl text-white font-bold mb-4">{course.title}</h2>
-                <PrimaryButton asChild>
-                  <Link href="https://app.jotform.com/242935086162560?utm_source=jotform_pwa" target="_blank" rel="noreferrer">
-                    Inscreva-se agora
-                  </Link>
-                </PrimaryButton>
+                <PrimaryButtonLink href="https://app.jotform.com/242935086162560?utm_source=jotform_pwa" target="_blank" rel="noreferrer">
+                  Inscreva-se agora
+                </PrimaryButtonLink>
               </div>
             </HeroContainer>
           ))

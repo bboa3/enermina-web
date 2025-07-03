@@ -1,5 +1,5 @@
 "use client";
-import PrimaryButton from '@/components/Buttons/Primary';
+import { PrimaryButton } from '@/components/Buttons/Primary';
 import CustomInput from '@/components/Form/CustomInput';
 import CustomSelect from '@/components/Form/CustomSelect';
 import CustomTextarea from '@/components/Form/CustomTextarea';

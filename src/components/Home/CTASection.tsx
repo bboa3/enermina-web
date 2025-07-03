@@ -2,10 +2,9 @@
 import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
 import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
 import enerminaAppImg from '@/assets/images/enermina-app.webp';
-import PrimaryButton from '@/components/Buttons/Primary';
-import SecondaryButton from '@/components/Buttons/Secondary';
+import { PrimaryButtonLink } from '@/components/Buttons/Primary';
+import { SecondaryButtonLink } from '@/components/Buttons/Secondary';
 import Image from 'next/image';
-import Link from 'next/link';
 
 const CTASection = () => {
   return (
@@ -19,23 +18,19 @@ const CTASection = () => {
             <p className="mt-4 text-lg text-black-700">
               Acesse uma vasta gama de documentos, conecte-se com profissionais e empresas do sector, mantenha-se atualizado sobre eventos e participe em discussões, tudo num só lugar.
             </p>
-            <div className="mt-8 max-w-62 md:max-w-full w-full flex flex-col sm:flex-row sm:items-center sm:justify-start gap-4">
-              <PrimaryButton asChild>
-                <Link href="https://play.google.com/" target="_blank" rel="noreferrer">
-                  <div className="flex items-center">
-                    <PlayStoreIcon className="w-5 h-5 mr-2" />
-                    Obter no Google Play
-                  </div>
-                </Link>
-              </PrimaryButton>
-              <SecondaryButton asChild>
-                <Link href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer">
-                  <div className="flex items-center bg-transparent">
-                    <AppleBrandIcon className="w-5 h-5 mr-2" />
-                    Baixar na App Store
-                  </div>
-                </Link>
-              </SecondaryButton>
+            <div className="w-full max-w-[32rem] flex flex-col sm:flex-row gap-3">
+              <PrimaryButtonLink href="https://play.google.com/" target="_blank" rel="noreferrer">
+                <div className="flex items-center">
+                  <PlayStoreIcon className="w-5 h-5 mr-2" />
+                  Obter no Google Play
+                </div>
+              </PrimaryButtonLink>
+              <SecondaryButtonLink href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer">
+                <div className="flex items-center bg-transparent">
+                  <AppleBrandIcon className="w-5 h-5 mr-2" />
+                  Baixar na App Store
+                </div>
+              </SecondaryButtonLink>
             </div>
           </div>
 
