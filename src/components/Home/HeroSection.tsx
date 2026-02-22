@@ -20,6 +20,7 @@ const HeroSection = () => {
             className="w-full h-full object-cover"
             src={enerminaGifDesktop}
             alt="Missão Enermina"
+            unoptimized
             priority={true}
           />
         )}
@@ -27,6 +28,7 @@ const HeroSection = () => {
           <Image
             className="w-full h-full object-cover"
             src={enerminaGifMobile}
+            unoptimized
             alt="Missão Enermina"
             priority={true}
           />
