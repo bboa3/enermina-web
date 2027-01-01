@@ -19,7 +19,13 @@ yarn preview    # testa a pasta out/ localmente
 
 Pare o `yarn dev` antes do build: ambos usam a pasta `.next` e os ficheiros misturam-se.
 
-Copie todo o conteúdo de `out/` para a raiz do domínio (ex.: `public_html`), incluindo o ficheiro oculto `.htaccess`. O servidor não precisa de Node.
+No servidor, o pm2 serve a pasta `out/` na porta 3010 (`ecosystem.config.js`) e o nginx encaminha o domínio (`deploy/localcontent.org.conf`). Para atualizar o site:
+
+```bash
+./deploy/deploy.sh
+```
+
+Em alternativa, num alojamento com Apache ou cPanel, copie o conteúdo de `out/` para a raiz do domínio, incluindo o `.htaccess`.
 
 ## Configuração
 
