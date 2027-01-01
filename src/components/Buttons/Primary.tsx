@@ -16,7 +16,7 @@ export const PrimaryButton: React.FC<PrimaryButtonProps> = ({ children, classNam
   return (
     <button
       {...props}
-      className={cx('flex items-center justify-center w-full py-2.5 px-4 bg-primary-500 text-white font-semibold rounded-lg shadow hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75', className)}
+      className={cx('flex items-center justify-center w-full py-2.5 px-4 bg-primary-700 text-white font-semibold rounded-lg shadow hover:bg-primary-800 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75', className)}
     >
       {children}
     </button>
@@ -27,7 +27,7 @@ export const PrimaryButtonLink: React.FC<PrimaryButtonLinkProps> = ({ children, 
   return (
     <Link
       {...props}
-      className={cx('w-full flex items-center justify-center py-2.5 px-4 bg-primary-500 text-white font-semibold rounded-lg shadow hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75', className)}
+      className={cx('w-full flex items-center justify-center py-2.5 px-4 bg-primary-700 text-white font-semibold rounded-lg shadow hover:bg-primary-800 focus:outline-none focus:ring-2 focus:ring-primary-400 focus:ring-opacity-75', className)}
     >
       {children}
     </Link>

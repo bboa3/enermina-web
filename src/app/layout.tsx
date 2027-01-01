@@ -1,3 +1,4 @@
+import { site } from "@/config/site";
 import "@/styles/globals.css";
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
@@ -10,8 +11,18 @@ const poppinsSans = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Enermina - Local Content Developers",
-  description: "Todo Moçambique na mão: documentos, profissionais, empresas e eventos locais. Enermina é para todo o Conteúdo Local e Global Conectando Moçambique.",
+  metadataBase: new URL(site.url),
+  title: {
+    default: site.title,
+    template: `%s | ${site.name}`,
+  },
+  description: site.description,
+  openGraph: {
+    type: "website",
+    locale: "pt_MZ",
+    siteName: site.name,
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({
@@ -20,10 +31,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="pt">
-      <body
-        className={`${poppinsSans.variable} antialiased`}
-      >
+    <html lang="pt-MZ">
+      <body className={`${poppinsSans.variable} antialiased`}>
         {children}
       </body>
     </html>

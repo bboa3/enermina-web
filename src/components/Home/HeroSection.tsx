@@ -1,95 +1,46 @@
-'use client';
-import AppleBrandIcon from '@/assets/icons/AppleBrandIcon';
-import PlayStoreIcon from '@/assets/icons/PlayStoreIcon';
-import enerminaGifDesktop from '@/assets/video/enermina-desktop.gif';
-import enerminaGifMobile from '@/assets/video/enermina-mobile.gif';
-import { PrimaryButtonLink } from '@/components/Buttons/Primary';
-import { SecondaryButtonLink } from '@/components/Buttons/Secondary';
+import bookImg from '@/assets/images/livro-conteudo-local.webp';
+import { site } from '@/config/site';
 import Image from 'next/image';
-import { useMediaQuery } from 'react-responsive';
+import Link from 'next/link';
 
 const HeroSection = () => {
-  const isDesktopOrLaptop = useMediaQuery({ minWidth: 1024 });
-  const isTabletOrMobile = useMediaQuery({ maxWidth: 1023 });
-
   return (
-    <section className="w-full min-h-screen relative bg-black overflow-hidden">
-      <div className="absolute w-full h-full inset-0">
-        {isDesktopOrLaptop && (
-          <Image
-            className="w-full h-full object-cover"
-            src={enerminaGifDesktop}
-            alt="Missão Enermina"
-            unoptimized
-            priority={true}
-          />
-        )}
-        {isTabletOrMobile && (
-          <Image
-            className="w-full h-full object-cover"
-            src={enerminaGifMobile}
-            unoptimized
-            alt="Missão Enermina"
-            priority={true}
-          />
-        )}
-        <div className="absolute w-full h-full inset-0 aspect-1097/845 bg-linear-to-tr from-black-950 to-primary-950 opacity-70"></div>
-      </div>
-
-      <div className="w-full h-full relative pt-24 pb-4 md:pb-8 sm:pt-32 lg:pt-40">
-        <div className="mx-auto max-w-7xl h-full justify-center items-center flex px-4 lg:px-8">
-          <div className="mx-auto my-auto w-full lg:mx-0 flex flex-col items-center">
-            <h1 className="text-5xl font-bold tracking-tight text-white md:text-6xl text-center">
-              Vamos Conectar Energias?
-            </h1>
-            <p className="mt-4 md:mt-6 text-base md:text-lg leading-7 md:leading-8 text-black-200 text-center">
-              Encontre Todos Documentos, Profissionais, Empresas, Eventos e Oportunidades Locais em Moçambique na Enermina - Plataforma Única do Conteúdo Local. Baixe o aplicativo Enermina hoje!
-            </p>
-            <div className="w-full max-w-[32rem] flex flex-col sm:flex-row gap-3">
-              <PrimaryButtonLink href="https://play.google.com/" target="_blank" rel="noreferrer">
-                <div className="flex items-center">
-                  <PlayStoreIcon className="w-5 h-5 mr-2" />
-                  Baixar para Android
-                </div>
-              </PrimaryButtonLink>
-              <SecondaryButtonLink href="https://www.apple.com/app-store/" target="_blank" rel="noreferrer">
-                <div className="flex items-center bg-transparent">
-                  <AppleBrandIcon className="w-5 h-5 mr-2" />
-                  Baixar para iOS
-                </div>
-              </SecondaryButtonLink>
-            </div>
-
-            {
-              isTabletOrMobile ? (
-                <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
-                  <div className="bg-black-900/0 rounded-lg p-3 sm:col-span-2">
-                    <p className="text-sm text-black-300 mt-1 italic">Conectando Moçambique</p>
-                  </div>
-                </div>
-              ) : (
-                <div className="mt-10 md:mt-16 grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-8">
-                  <div className="bg-black-900/70 rounded-lg p-3">
-                    <h3 className="text-lg font-semibold text-white">Enermina Files</h3>
-                    <p className="text-sm text-black-300 mt-1">Livros, Monografias, Relatórios, Normas, Formulários, Jornais e Publicações</p>
-                  </div>
-                  <div className="bg-black-900/70 rounded-lg p-3">
-                    <h3 className="text-lg font-semibold text-white">Enermina Business</h3>
-                    <p className="text-sm text-black-300 mt-1">Empresas, Projectos, Multinacionais, Agências de Investimento, Câmaras, Bancos, Academia e Associações</p>
-                  </div>
-                  <div className="bg-black-900/70 rounded-lg p-3">
-                    <h3 className="text-lg font-semibold text-white">Enermina Workforce</h3>
-                    <p className="text-sm text-black-300 mt-1">Graduados, Técnicos, Especialistas, Consultores, Cientistas e Expatriados</p>
-                  </div>
-                  <div className="bg-black-900/70 rounded-lg p-2">
-                    <h3 className="text-lg font-semibold text-white">Enermina Events</h3>
-                    <p className="text-sm text-black-300 mt-1">Conferências, Workshops, Festivais, Treinamentos, Seminários, Exibições e Feiras</p>
-                  </div>
-                </div>
-              )
-            }
+    <section className="relative overflow-hidden bg-primary-950 text-white">
+      <div className="mx-auto flex max-w-7xl items-center px-4 lg:min-h-[38rem] lg:px-8">
+        <div className="w-full py-14 md:py-20 lg:w-1/2 lg:pr-10">
+          <h1 className="text-4xl leading-tight font-bold tracking-tight text-balance sm:text-5xl xl:text-6xl xl:leading-[1.1]">
+            A plataforma do conteúdo local em Moçambique
+          </h1>
+          <p className="mt-6 max-w-xl text-lg leading-8 text-primary-100">
+            A Enermina liga empresas, profissionais e conhecimento aos projectos de energia e da indústria extractiva. Vamos conectar energias?
+          </p>
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+            <a
+              href={site.enrolUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="rounded-lg border border-white bg-white px-6 py-3.5 text-center font-semibold text-primary-950 hover:bg-primary-100"
+            >
+              Inscrever-me na Academia
+            </a>
+            <Link
+              href="/fale-connosco/?motivo=parceria"
+              className="rounded-lg border border-white/50 px-6 py-3.5 text-center font-semibold hover:bg-white/10"
+            >
+              Ser parceiro
+            </Link>
           </div>
         </div>
+      </div>
+
+      {/* O corte diagonal repete o ângulo de 60° dos triângulos do logótipo. */}
+      <div className="h-72 sm:h-96 lg:absolute lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[48%] lg:[clip-path:polygon(0_0,100%_0,100%_100%,min(22rem,45%)_100%)]">
+        <Image
+          src={bookImg}
+          alt="Participantes a ler O Livro de Conteúdo Local num evento da Enermina"
+          priority
+          className="h-full w-full object-cover object-[60%_30%]"
+        />
       </div>
     </section>
   );

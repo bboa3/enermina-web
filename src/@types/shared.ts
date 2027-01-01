@@ -26,10 +26,3 @@ export enum MediaType {
   PDF = 'application/pdf',
   MP4 = 'video/mp4'
 }
-
-export enum S3Folder {
-  USERS = 'users',
-  ARTICLES = 'articles',
-  BUSINESSES = 'businesses',
-  RESOURCES = 'resources'
-}

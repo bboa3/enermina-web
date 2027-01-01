@@ -1,4 +1,11 @@
 import Layout from "@/components/Layout";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Política de Privacidade",
+  description: "Como a Enermina recolhe, usa e protege os seus dados pessoais.",
+  alternates: { canonical: "/politicas/" },
+};
 
 export default function PrivacyPolicy() {
   return (
@@ -15,7 +22,7 @@ export default function PrivacyPolicy() {
             <p className="text-sm text-gray-500">quarta-feira, 9 de abril de 2025</p>
             {/* Kept Author and Contact Info */}
             <p className="text-sm text-gray-500 mt-1">Elaborado pela Enermina - Academia do Conteúdo Local</p>
-            <p className="text-sm text-gray-500 mt-1">www.enermina.org | Conectando Energias</p>
+            <p className="text-sm text-gray-500 mt-1">www.localcontent.org | Conectando Energias</p>
             <p className="text-xs text-gray-500 mt-2">NUIT: 400829810-NUEL: 100912414 | Cidade de Angoche, Nampula, Moçambique | Linha Verde: (+258) 846898928 | 840210169</p>
           </div>
 
@@ -29,7 +36,7 @@ export default function PrivacyPolicy() {
               Agradecemos a sua atenção e esperamos uso produtivo e rentável da Plataforma Única do Conteúdo Local. {/* [source: 10] */}
             </p>
             <p className="mb-3">
-              As perguntas e comentários sobre os termos e uso do aplicativo Enermina podem contactar-nos em www.enermina.org, help@enermina.org ou acessando Menú, Termos e Condições {">"} Política de Privacidade. {/* [source: 11] */}
+              As perguntas e comentários sobre os termos e uso do aplicativo Enermina podem contactar-nos em www.localcontent.org, Linha Verde (+258) 846898928 ou acessando Menú, Termos e Condições {">"} Política de Privacidade. {/* [source: 11] */}
             </p>
             <p className="mb-3">
               Ao usar Enermina, você concorda com os Termos estabelecidos entre você e Mozambique Energy Intelligence Limitada, empresa integralmente moçambicana com endereço na Rua de Muchelele 151, Angoche. {/* [source: 12] */}
@@ -49,7 +56,7 @@ export default function PrivacyPolicy() {
               A nossa Política de Privacidade aplica-se a todos os Usuários e Visitantes dos nossos Serviços. {/* [source: 18] */} Esta Política de Privacidade esclarece a forma como a Enermina colecta, usa e protege informação por si fornecida. {/* [source: 19] */} Os nossos usuários subscritos ("Usuários") compartilham suas identidades profissionais, interagem com sua rede, trocam conhecimentos e informações profissionais, publicam e visualizam conteúdos relevantes, aprendem e desenvolvem competências e encontram oportunidades de carreira e negócios locais em Moçambique. {/* [source: 20] */} O Conteúdo e os dados de alguns de nossos Serviços podem ser visíveis para não-usuários ("Visitantes") ou pessoas sem nenhum plano subscrito. {/* [source: 21] */}
             </p>
             <p className="mb-3">
-              Esta Política de Privacidade se aplica ao www.enermina.org, aos aplicativos da marca Enermina e a outros sites, aplicativos, comunicações e serviços da marca Enermina oferecidos pela Enermina ("Serviços"), incluindo Serviços externos, como os nossos anúncios e plugins, com excepção aos serviços que declaram ser oferecidos de acordo com uma política de privacidade diferente. {/* [source: 22] */}
+              Esta Política de Privacidade se aplica ao www.localcontent.org, aos aplicativos da marca Enermina e a outros sites, aplicativos, comunicações e serviços da marca Enermina oferecidos pela Enermina ("Serviços"), incluindo Serviços externos, como os nossos anúncios e plugins, com excepção aos serviços que declaram ser oferecidos de acordo com uma política de privacidade diferente. {/* [source: 22] */}
             </p>
           </section>
 
@@ -115,10 +122,10 @@ export default function PrivacyPolicy() {
           <section className="mb-6">
             <h4 className="text-xl font-semibold mb-3 text-black-900">Cadastro</h4>
             <p className="mb-3">
-              Alguns dos nossos produtos e serviços cobramos automaticamente no período anual na base de subscrição. {/* [source: 48] */} Isso significa que você será cobrado em avanço (adiantado), numa base recorrente designada ciclo de cobrança. {/* [source: 49] */} O ciclo de cobrança é geralmente anual dependendo do Plano de Subscrição por si escolhido no acto de registo. {/* [source: 50] */} Sua subscrição será automaticamente renovada ao fim do ciclo de cobrança. {/* [source: 51] */} Poderá cancelar a sua subscrição, mantendo seus direitos de uso do produto até terminar o período de subscrição. {/* [source: 52] */} Ao cancelar a subscrição, terá acesso básico ao produto ou serviço, sendo necessário solicitar o Reactivar através do user@enermina.org. {/* [source: 53] */}
+              Alguns dos nossos produtos e serviços cobramos automaticamente no período anual na base de subscrição. {/* [source: 48] */} Isso significa que você será cobrado em avanço (adiantado), numa base recorrente designada ciclo de cobrança. {/* [source: 49] */} O ciclo de cobrança é geralmente anual dependendo do Plano de Subscrição por si escolhido no acto de registo. {/* [source: 50] */} Sua subscrição será automaticamente renovada ao fim do ciclo de cobrança. {/* [source: 51] */} Poderá cancelar a sua subscrição, mantendo seus direitos de uso do produto até terminar o período de subscrição. {/* [source: 52] */} Ao cancelar a subscrição, terá acesso básico ao produto ou serviço, sendo necessário solicitar o Reactivar através da Linha Verde (+258) 846898928. {/* [source: 53] */}
             </p>
             <p className="mb-3">
-              Acesse www.enermina.org, App Store, Google Play Store, e baixe o aplicativo Enermina SVP - Plataforma Única do Conteúdo Local. {/* [source: 54] */} Conecte-se à internet e Cadastre a sua Conta com E-mail e Password. {/* [source: 55] */} Após registar-se torne o seu perfil profissional e visível no mercado actualizando o Plano de Subscrição. {/* [source: 56] */}
+              Acesse www.localcontent.org, App Store, Google Play Store, e baixe o aplicativo Enermina SVP - Plataforma Única do Conteúdo Local. {/* [source: 54] */} Conecte-se à internet e Cadastre a sua Conta com E-mail e Password. {/* [source: 55] */} Após registar-se torne o seu perfil profissional e visível no mercado actualizando o Plano de Subscrição. {/* [source: 56] */}
             </p>
             <p className="mb-3">
               Para criar uma conta, você precisa fornecer dados que incluem e-mail, password, e outros dados básicos adicionados após a primeira ligação como nome, contacto, fotografia, endereço, data de nascimento e biografia. {/* [source: 57] */} Ao subscrever em um Serviço Premium, você fornece informações sobre a forma de pagamento (como um cartão de crédito) e cobrança. {/* [source: 58] */}
@@ -261,7 +268,7 @@ export default function PrivacyPolicy() {
               Para fornecer, melhorar e apoiar nossos serviços, podemos compartilhar suas informações com a empresa-mãe, Mozambique Energy Intelligence, localizada na República de Moçambique, ou outra entidade do grupo responsável pelo funcionamento e melhoria dos serviços. {/* [source: 111] */}
             </p>
             <p className="mb-3">
-              Se a Enermina receber uma ordem válida das autoridades judiciais relevantes que confirme que você é um suspeito em um caso envolvendo actividades criminosas que violem os Termos de Uso da Enermina, realizaremos uma análise e consideração legal da solicitação, podendo divulgar seu endereço e contactos às autoridades relevantes. {/* [source: 112] */} Se algum dado for compartilhado, incluiremos tais ocorrências em um relatório anual de transparência publicado em www.enermina.org e aplicativo Enermina. {/* [source: 113] */}
+              Se a Enermina receber uma ordem válida das autoridades judiciais relevantes que confirme que você é um suspeito em um caso envolvendo actividades criminosas que violem os Termos de Uso da Enermina, realizaremos uma análise e consideração legal da solicitação, podendo divulgar seu endereço e contactos às autoridades relevantes. {/* [source: 112] */} Se algum dado for compartilhado, incluiremos tais ocorrências em um relatório anual de transparência publicado em www.localcontent.org e aplicativo Enermina. {/* [source: 113] */}
             </p>
           </section>
 
@@ -280,7 +287,7 @@ export default function PrivacyPolicy() {
           <section className="mb-6">
             <h4 className="text-xl font-semibold mb-3 text-black-900">Excluir Conta</h4>
             <p className="mb-3">
-              Você pode excluir sua conta da Enermina enviando um e-mail (Desactivar Nome do Usuário) para user@enermina.org. {/* [source: 118] */}
+              Você pode excluir sua conta da Enermina contactando-nos (Desactivar Nome do Usuário) através da Linha Verde (+258) 846898928. {/* [source: 118] */}
             </p>
           </section>
 
@@ -353,7 +360,7 @@ export default function PrivacyPolicy() {
           <section className="mb-6">
             <h4 className="text-xl font-semibold mb-3 text-black-900">Suporte ao Cliente</h4>
             <p className="mb-3">
-              Temos linhas abertas para apoiar os usuários em suas questões através do sistema ou por e-mail: help@enermina.org. {/* [source: 148] */}
+              Temos linhas abertas para apoiar os usuários em suas questões através do sistema ou por telefone: Linha Verde (+258) 846898928. {/* [source: 148] */}
             </p>
           </section>
 
@@ -381,27 +388,27 @@ export default function PrivacyPolicy() {
                 <tbody>
                   <tr>
                     <td className="border px-4 py-2">Download</td>
-                    <td className="border px-4 py-2">www.enermina.org</td>
+                    <td className="border px-4 py-2">www.localcontent.org</td>
                     <td className="border px-4 py-2">Baixar Software (Android e iOS)</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Comercial</td>
-                    <td className="border px-4 py-2">svp@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Pagamentos, Publicidade e Pagamentos</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Parcerias</td>
-                    <td className="border px-4 py-2">localcontent@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Solitação, Gestão e Renovação de Parcerias</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Apoio</td>
-                    <td className="border px-4 py-2">help@enermina.org</td> {/* Corrected typo if present */}
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Baixar, Instalação, Registo e Uso Geral</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Contas</td>
-                    <td className="border px-4 py-2">user@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Cancelar Subscrição, Eliminar Contar</td>
                   </tr>
                 </tbody>

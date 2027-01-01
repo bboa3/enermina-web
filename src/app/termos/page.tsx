@@ -1,4 +1,11 @@
 import Layout from "@/components/Layout";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Termos de Uso",
+  description: "Termos de uso da plataforma Enermina.",
+  alternates: { canonical: "/termos/" },
+};
 
 export default function TermsAndConditions() {
   return (
@@ -11,7 +18,7 @@ export default function TermsAndConditions() {
             <h3 className="text-2xl font-bold text-primary-700 mb-2">TERMOS DE USO</h3>
             <p className="text-sm text-gray-500">quarta-feira, 2 de abril de 2025</p>
             <p className="text-sm text-gray-500 mt-1">Elaborado pela Enermina - Academia do Conteúdo Local</p>
-            <p className="text-sm text-gray-500 mt-1">www.enermina.org | Conectando Energias</p>
+            <p className="text-sm text-gray-500 mt-1">www.localcontent.org | Conectando Energias</p>
             <p className="text-xs text-gray-500 mt-2">NUIT: 400829810-NUEL: 100912414 | Cidade de Angoche, Nampula, Moçambique | Linha Verde: (+258) 846898928 | 840210169</p>
           </div>
 
@@ -22,7 +29,7 @@ export default function TermsAndConditions() {
               Saudações Enérgicas, Vamos Conectar Energias? O uso do aplicativo Enermina - Plataforma Única do Conteúdo Local está sujeito a estes Termos de Serviço (ou "Termos"). Agradecemos a sua atenção e esperamos uso produtivo e rentável da Plataforma Única do Conteúdo Local.
             </p>
             <p className="mb-3">
-              As perguntas e comentários sobre os termos e uso do aplicativo Enermina podem contactar-nos em www.enermina.org, help@enermina.org ou acessando Menú, Termos e Condições.
+              As perguntas e comentários sobre os termos e uso do aplicativo Enermina podem contactar-nos em www.localcontent.org, Linha Verde (+258) 846898928 ou acessando Menú, Termos e Condições.
             </p>
             <p className="mb-3">
               Ao usar Enermina, você concorda com os Termos estabelecidos entre você e Mozambique Energy Intelligence Limitada, empresa integralmente moçambicana com endereço na Rua de Muchelele 151, Angoche.
@@ -100,10 +107,10 @@ export default function TermsAndConditions() {
           <section className="mb-6">
             <h4 className="text-xl font-semibold mb-3 text-black-900">Subscrição</h4>
             <p className="mb-3">
-              Alguns dos nossos produtos e serviços cobramos automaticamente no período anual na base de subscrição. Isso significa que você será cobrado em avanço (adiantado), numa base recorrente designada ciclo de cobrança. O ciclo de cobrança é geralmente anual dependendo do Plano de Subscrição por si escolhido no acto de registo. Sua subscrição será automaticamente renovada ao fim do ciclo de cobrança. Poderá cancelar a sua subscrição, mantendo seus direitos de uso do produto até terminar o período de subscrição. Ao cancelar a subscrição, terá acesso básico ao produto ou serviço, sendo necessário solicitar o Reactivar através do user@enermina.org.
+              Alguns dos nossos produtos e serviços cobramos automaticamente no período anual na base de subscrição. Isso significa que você será cobrado em avanço (adiantado), numa base recorrente designada ciclo de cobrança. O ciclo de cobrança é geralmente anual dependendo do Plano de Subscrição por si escolhido no acto de registo. Sua subscrição será automaticamente renovada ao fim do ciclo de cobrança. Poderá cancelar a sua subscrição, mantendo seus direitos de uso do produto até terminar o período de subscrição. Ao cancelar a subscrição, terá acesso básico ao produto ou serviço, sendo necessário solicitar o Reactivar através da Linha Verde (+258) 846898928.
             </p>
             <p className="mb-3">
-              Acesse www.enermina.org, App Store, Google Play Store, e baixe o aplicativo Enermina SVP - Plataforma Única do Conteúdo Local. Conecte-se à internet e Cadastre a sua Conta com E-mail e Password. Após registar-se torne o seu perfil profissional e visível no mercado actualizando o Plano de Subscrição.
+              Acesse www.localcontent.org, App Store, Google Play Store, e baixe o aplicativo Enermina SVP - Plataforma Única do Conteúdo Local. Conecte-se à internet e Cadastre a sua Conta com E-mail e Password. Após registar-se torne o seu perfil profissional e visível no mercado actualizando o Plano de Subscrição.
             </p>
           </section>
 
@@ -308,27 +315,27 @@ export default function TermsAndConditions() {
                 <tbody>
                   <tr>
                     <td className="border px-4 py-2">Download</td>
-                    <td className="border px-4 py-2">www.enermina.org</td>
+                    <td className="border px-4 py-2">www.localcontent.org</td>
                     <td className="border px-4 py-2">Baixar Software (Android e iOS)</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Comercial</td>
-                    <td className="border px-4 py-2">svp@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Pagamentos, Publicidade e Pagamentos</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Parcerias</td>
-                    <td className="border px-4 py-2">localcontent@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Solitação, Gestão e Renovação de Parcerias</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Apoio</td>
-                    <td className="border px-4 py-2">help@nermina.org</td> {/* Note: typo in original doc? 'nermina.org' */}
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Baixar, Instalação, Registo e Uso Geral</td>
                   </tr>
                   <tr>
                     <td className="border px-4 py-2">Contas</td>
-                    <td className="border px-4 py-2">user@enermina.org</td>
+                    <td className="border px-4 py-2">Linha Verde (+258) 846898928</td>
                     <td className="border px-4 py-2">Cancelar Subscrição, Eliminar Contar</td>
                   </tr>
                 </tbody>

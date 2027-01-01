@@ -24,11 +24,13 @@ setLocale({
   },
 });
 
+export const PARTNERSHIP_REASON = 'Interesse em Parceria (Negócios)';
+
 export const reasonItems: SelectItem[] = [
   { value: 'Dúvida / Pedido de Informação', label: 'Dúvida / Pedido de Informação' },
   { value: 'Sugestão de Melhoria', label: 'Sugestão de Melhoria' },
   { value: 'Reclamação / Problema', label: 'Reclamação / Problema' },
-  { value: 'Interesse em Parceria (Negócios)', label: 'Interesse em Parceria (Negócios)' },
+  { value: PARTNERSHIP_REASON, label: PARTNERSHIP_REASON },
   { value: 'Pagamentos e Faturação', label: 'Pagamentos e Faturação' },
   { value: 'Outro Assunto', label: 'Outro Assunto' },
 ]
@@ -39,5 +41,5 @@ export const SupportContactValidatorSchema = Yup.object().shape({
   phone: Yup.string().label('Número de telefone'),
   subject: Yup.string().max(100).label('Assunto'),
   message: Yup.string().max(4000).required().label('Mensagem'),
-  reason: Yup.string().oneOf(reasonItems.map((item) => item.value)).required().label('Motivo da Contacto'),
+  reason: Yup.string().oneOf(reasonItems.map((item) => item.value)).required().label('Motivo do Contacto'),
 });

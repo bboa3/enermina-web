@@ -25,7 +25,7 @@ const CustomSelect: React.FC<Props> = ({ label, actionLabel, error, id, items, .
         aria-invalid={!!error}
         aria-describedby={`${id}-error`}
       >
-        <option value="" disabled selected hidden>
+        <option value="" disabled hidden>
           {actionLabel || 'Selecione uma opção'}
         </option>
         {
